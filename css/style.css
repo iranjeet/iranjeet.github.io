@@ -234,7 +234,7 @@ a.contact-link:hover { border-color: #aab4c1; transform: translateX(4px); }
   }
   .main-nav.open { opacity: 1; visibility: visible; transform: translateY(0); }
   .main-nav .nav-resume { margin-top: 12px; font-size: 14px; }
-  .hero { height: auto; max-height: none; min-height: 790px; padding: 120px 0 82px; }
+  .hero { height: auto; max-height: none; min-height: 0; padding: 112px 0 60px; }
   .hero-inner { grid-template-columns: 1fr; }
   .hero-copy { position: relative; z-index: 3; }
   .hero h1 { font-size: clamp(48px, 15vw, 68px); letter-spacing: -3px; }
@@ -245,8 +245,9 @@ a.contact-link:hover { border-color: #aab4c1; transform: translateX(4px); }
   .hero-proof div { min-width: 0; flex: 1; padding-right: 10px; margin-right: 10px; }
   .hero-proof strong { font-size: 22px; }
   .hero-proof span { display: none; }
-  .hero-visual { position: absolute; right: -105px; bottom: -50px; width: 230px; opacity: .32; }
-  .portrait-card { height: 340px; }
+  .hero-visual { position: relative; right: auto; bottom: auto; width: 210px; justify-self: center; margin-top: 36px; opacity: 1; }
+  .portrait-card { height: 280px; border-radius: 140px 140px 12px 12px; }
+  .portrait-caption { left: 20px; bottom: 18px; }
   .status-pill, .tech-orbit { display: none; }
   .scroll-cue { display: none; }
   .section { padding: 78px 0; }
